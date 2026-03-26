@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #10212b;
+  background: #f2fbfa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-heading {
+  font-family: "Sora", sans-serif;
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+}
